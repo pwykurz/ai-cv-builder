@@ -39,7 +39,7 @@
     "cv:all": "node scripts/cv.mjs --all"
   },
   "dependencies": {
-    "@fontsource/lato": "^5.3.0",
+    "@fontsource/lato": "^5.3.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
   },
